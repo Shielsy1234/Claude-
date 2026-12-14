@@ -67,9 +67,9 @@ Everything here is ready to copy and paste into Fiverr. Replace anything in **[b
 | **Data cleanup** | — | Light | Full |
 | **Revisions** | 1 | 2 | 3 |
 | **Delivery** | 2 days | 3 days | 5 days |
-| **Starting price** | **$25** | **$50** | **$100** |
+| **Starting price** | **$15** | **$35** | **$70** |
 
-> **New-seller tip:** keep these prices until you have 5–10 five-star reviews, then raise them by roughly 30–50%.
+> **Why these prices:** established dashboard sellers on Fiverr charge about $20 / $45 / $80 (checked December 2026). A new seller with no reviews should come in slightly under that. Once you have 5–10 five-star reviews, raise prices to match them.
 
 **Extras (gig add-ons):**
 - Extra-fast delivery (24 hours): +$15
